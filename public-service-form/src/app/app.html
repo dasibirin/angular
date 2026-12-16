@@ -1,0 +1,30 @@
+<h1>פנייה למחלקת שירות הציבור</h1>
+
+<form>
+	<div>
+		<label for="fullName">שם הפונה:</label>
+		<input id="fullName" name="fullName" type="text" required ngModel #fullNameModel="ngModel" [appFieldHighlight]="fullNameModel.invalid ?? false">
+	</div>
+
+	<div>
+		<label for="address">כתובת:</label>
+		<input id="address" name="address" type="text" required ngModel #addressModel="ngModel" [appFieldHighlight]="addressModel.invalid ?? false">
+	</div>
+
+	<div>
+		<label for="phone">טלפון:</label>
+		<input id="phone" name="phone" type="tel" required ngModel #phoneModel="ngModel" [appFieldHighlight]="phoneModel.invalid ?? false">
+	</div>
+
+	<div>
+		<label for="email">מייל:</label>
+		<input id="email" name="email" type="email" required ngModel #emailModel="ngModel" [appFieldHighlight]="emailModel.invalid ?? false">
+	</div>
+
+	<div>
+		<label for="reason">סיבת הפנייה:</label>
+		<textarea id="reason" name="reason" required ngModel #reasonModel="ngModel" [appFieldHighlight]="reasonModel.invalid ?? false"></textarea>
+	</div>
+
+	<button type="submit">שליחת הפנייה</button>
+</form>
